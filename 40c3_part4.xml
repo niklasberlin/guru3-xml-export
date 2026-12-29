@@ -1,4 +1,19 @@
 <YealinkIPPhoneDirectory>
+  <DirectoryEntry><Name>profmaad (Transalpin)</Name><Telephone>4423</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>profmaad (Transalpin)</Name><Telephone>2301</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>Profpatsch (OFPAT) (OpenLab Augsburg)</Name><Telephone>63728</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>prog|hrt (around)</Name><Telephone>7349</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>Projekt 31 (Komona - Komon*in (B3))</Name><Telephone>31099</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>Projektor 3000</Name><Telephone>13000</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>promasu</Name><Telephone>6389</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>prose</Name><Telephone>6672</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>Proto</Name><Telephone>89175</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>Protracker (Chaoswelle)</Name><Telephone>8242</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>provisioner (c-base Habitat, DIDay Assembly)</Name><Telephone>50729</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>ProZion24</Name><Telephone>9466</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>ProZion24 | 5G</Name><Telephone>67864</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>ProZion24 | DECT</Name><Telephone>3091</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>prozyon</Name><Telephone>2454</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>prozyon (xHain)</Name><Telephone>7769</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>PruefMarius</Name><Telephone>6708</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>PseudoSoph</Name><Telephone>41923</Telephone></DirectoryEntry>
@@ -82,6 +97,7 @@
   <DirectoryEntry><Name>r (cyber)</Name><Telephone>6757</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>R0oxY (/bin/hacken)</Name><Telephone>2219</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>R0Y</Name><Telephone>89595</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>r1c1</Name><Telephone>95484</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>r2a</Name><Telephone>7518</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>r2r0 (chaospott)</Name><Telephone>42496</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>r3n</Name><Telephone>6906</Telephone></DirectoryEntry>
@@ -104,6 +120,7 @@
   <DirectoryEntry><Name>Rachel (Port39)</Name><Telephone>96870</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Rad4day (Ctf habitat)</Name><Telephone>6451</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>radek MSZ RP</Name><Telephone>78954</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>Radi (A1)</Name><Telephone>83850</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Radiirgummii -&gt; jetzt: SNMP (7667)</Name><Telephone>5069</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Radio Mainframe (Mainframe)</Name><Telephone>73090</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>RadioactiveHydra</Name><Telephone>25264</Telephone></DirectoryEntry>
@@ -353,7 +370,7 @@
   <DirectoryEntry><Name>rose / blltrx on DECT</Name><Telephone>7731</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>rose / blltrx on GSM</Name><Telephone>7732</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Rose Turing (someone took my 6455 for milk :()</Name><Telephone>7673</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>rosenclosed Main</Name><Telephone>7773</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>rosenclosed (she/her, Rose)</Name><Telephone>7773</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>rostbot</Name><Telephone>30161</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>rot13 (Infodesk)</Name><Telephone>2396</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>rotanid (Bratzenamt / CCC-RP)</Name><Telephone>29851</Telephone></DirectoryEntry>
@@ -517,6 +534,7 @@
   <DirectoryEntry><Name>Sato (CCCFR)</Name><Telephone>78967</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>saucisse</Name><Telephone>79079</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>saumon</Name><Telephone>32842</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>Sausage (Finger)</Name><Telephone>81730</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>SAVED (GAME)</Name><Telephone>72833</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>SaWe (40C3)</Name><Telephone>78680</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>saxnot</Name><Telephone>7296</Telephone></DirectoryEntry>
@@ -1053,6 +1071,7 @@
   <DirectoryEntry><Name>Stefi (retro)</Name><Telephone>55969</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Stefon</Name><Telephone>92836</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>steinhorror</Name><Telephone>36020</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>steinhorror 5G</Name><Telephone>39514</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>stella</Name><Telephone>7852</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>stella (/dev/lol)</Name><Telephone>2905</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Stella (moth)</Name><Telephone>86912</Telephone></DirectoryEntry>
@@ -1316,6 +1335,7 @@
   <DirectoryEntry><Name>tessaK9 (CCCHH)</Name><Telephone>8759</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>test</Name><Telephone>4525</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Test</Name><Telephone>63187</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>Test</Name><Telephone>89578</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Test Audio</Name><Telephone>24388</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Test DECT</Name><Telephone>46981</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Test GSM from Intro</Name><Telephone>34972</Telephone></DirectoryEntry>
@@ -1358,7 +1378,7 @@
   <DirectoryEntry><Name>The_Cat_Art DECT (Node-K)</Name><Telephone>6212</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>The_Cat_Art@40C3_Mobile</Name><Telephone>4621</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>the_flx (Hall C)</Name><Telephone>5387</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>the_flx (Everywhere)</Name><Telephone>3384</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>the_flx (Backup) (Chaosfurs)</Name><Telephone>3384</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>The_paranoid</Name><Telephone>77390</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>the_void</Name><Telephone>8604</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>thea</Name><Telephone>8432</Telephone></DirectoryEntry>
@@ -1679,6 +1699,7 @@
   <DirectoryEntry><Name>tronjr (BitsNBugs)</Name><Telephone>5328</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>troob</Name><Telephone>8199</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>tropf (c3d2)</Name><Telephone>4477</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>Trotzkistische Aktion</Name><Telephone>31576</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Trouble</Name><Telephone>44363</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>trouff (Messe Hambzrg)</Name><Telephone>86707</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>TrueDoctor</Name><Telephone>7579</Telephone></DirectoryEntry>
@@ -1690,6 +1711,7 @@
   <DirectoryEntry><Name>TRWL</Name><Telephone>8795</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>trx</Name><Telephone>87965</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>ts_void</Name><Telephone>8648</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>Tschagga (None)</Name><Telephone>96702</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>tschorn (Cocktailbar)</Name><Telephone>3017</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Tschotsch</Name><Telephone>3824</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>tsuga (Lost/Found/Coat/Cloak)</Name><Telephone>50720</Telephone></DirectoryEntry>
@@ -1974,7 +1996,6 @@
   <DirectoryEntry><Name>wanda</Name><Telephone>3472</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>WanderBi</Name><Telephone>3014</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Wanja (Bahnhof)</Name><Telephone>21165</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>wanne40C</Name><Telephone>47380</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Wardi (40c3)</Name><Telephone>92174</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>waren (.hidden)</Name><Telephone>41075</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Warez</Name><Telephone>9273</Telephone></DirectoryEntry>
@@ -1992,6 +2013,7 @@
   <DirectoryEntry><Name>wbg:IP01</Name><Telephone>63801</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>wbg:IP02</Name><Telephone>63802</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>wbpt</Name><Telephone>7916</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>WCKRF - Weckruf (Alarm) (Wird dich wecken)</Name><Telephone>92573</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Wdlbrmft</Name><Telephone>92526</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>WE HAVE A 2319</Name><Telephone>2319</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>webbie (komona)</Name><Telephone>6664</Telephone></DirectoryEntry>
@@ -2055,7 +2077,7 @@
   <DirectoryEntry><Name>Wiktor</Name><Telephone>61569</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>wil</Name><Telephone>41395</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>wilga</Name><Telephone>6139</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>wilkis</Name><Telephone>72095</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>wilkis</Name><Telephone>39781</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>will</Name><Telephone>3066</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>will o wisp (it/they/she)</Name><Telephone>9680</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>will-h</Name><Telephone>9455</Telephone></DirectoryEntry>
@@ -2177,26 +2199,4 @@
   <DirectoryEntry><Name>XGWQ</Name><Telephone>9497</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Xhain Assembly (Xhain Assembly)</Name><Telephone>4246</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>XHRT</Name><Telephone>9478</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>xian</Name><Telephone>4103</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>xieve (XIEV) (N50)</Name><Telephone>9438</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>xija jim</Name><Telephone>9452</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>xil (xil assembly)</Name><Telephone>3945</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>Xira</Name><Telephone>43961</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>Xjs</Name><Telephone>51954</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>xkaz</Name><Telephone>2666</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>xmpp helpline</Name><Telephone>9677</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>xoh (Segmentation Vault)</Name><Telephone>4699</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>xonx (FREILab // Drone Zone)</Name><Telephone>7912</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>xor/a</Name><Telephone>9672</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>xoy (Chaostreff Dortmund &amp; Friends)</Name><Telephone>8220</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>xperimental (mobil)</Name><Telephone>4640</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>xRey</Name><Telephone>9739</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>xro (realraum)</Name><Telephone>6976</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>xro (realraum)</Name><Telephone>2976</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>xro GSM</Name><Telephone>7976</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>Xu (Probably at Heaven)</Name><Telephone>9898</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>Xyng</Name><Telephone>3103</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>xyoz</Name><Telephone>7131</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>Xyrill (Podcast-Universum)</Name><Telephone>5169</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>Xyz00777 (C3Stadtwerke, c3sign, HDGDL)</Name><Telephone>3177</Telephone></DirectoryEntry>
 </YealinkIPPhoneDirectory>

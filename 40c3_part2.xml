@@ -1,4 +1,8 @@
 <YealinkIPPhoneDirectory>
+  <DirectoryEntry><Name>Ember (CCC)</Name><Telephone>66341</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>embers</Name><Telephone>4569</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>embr</Name><Telephone>3627</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>Embroidery (Embroidery)</Name><Telephone>9565</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>EMC</Name><Telephone>5121</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Emerson_Tan (Miliways)</Name><Telephone>95147</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Emery</Name><Telephone>64801</Telephone></DirectoryEntry>
@@ -20,6 +24,7 @@
   <DirectoryEntry><Name>Emmania (Berlin)</Name><Telephone>6552</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Emmer</Name><Telephone>8044</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>emmflo</Name><Telephone>48302</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>Emmi</Name><Telephone>79654</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Emmii</Name><Telephone>9552</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Emmy (wraf)</Name><Telephone>9723</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>emo-mruczek (Cebula Cluster)</Name><Telephone>61800</Telephone></DirectoryEntry>
@@ -253,6 +258,7 @@
   <DirectoryEntry><Name>feliks</Name><Telephone>7003</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Felix (c3space)</Name><Telephone>7359</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Felix (Altnasen Intelligence)</Name><Telephone>41642</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>Felix</Name><Telephone>38024</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>felix</Name><Telephone>95802</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Felix (Hardware Hacking Area)</Name><Telephone>43494</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Felix (MYS)</Name><Telephone>63959</Telephone></DirectoryEntry>
@@ -849,7 +855,6 @@
   <DirectoryEntry><Name>GSM Peter</Name><Telephone>6899</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>gsm tw (40c3)</Name><Telephone>5484</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>gsm.cbix</Name><Telephone>64368</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>GSM1 (F-04D)</Name><Telephone>89578</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>gsmoni</Name><Telephone>5082</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>gsmSec (muCCC assembly)</Name><Telephone>30732</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>gstv</Name><Telephone>9203</Telephone></DirectoryEntry>
@@ -1206,6 +1211,7 @@
   <DirectoryEntry><Name>Iman</Name><Telephone>6816</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Imarok (Chaos Mauldasch)</Name><Telephone>4675</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>immi (ccc)</Name><Telephone>96871</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>Immi</Name><Telephone>60949</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>imod</Name><Telephone>83600</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>imod</Name><Telephone>78987</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>implr dect</Name><Telephone>36427</Telephone></DirectoryEntry>
@@ -1355,7 +1361,6 @@
   <DirectoryEntry><Name>jabot</Name><Telephone>33443</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Jack</Name><Telephone>5225</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>jack</Name><Telephone>98498</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>Jacky66</Name><Telephone>51479</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Jacob (Jacob's pocket (hopefully))</Name><Telephone>43497</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Jacopo</Name><Telephone>9078</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Jacopo</Name><Telephone>34120</Telephone></DirectoryEntry>
@@ -1899,6 +1904,7 @@
   <DirectoryEntry><Name>keine</Name><Telephone>6166</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Keine Verbindung in Ostfriesland</Name><Telephone>9813</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Keiner</Name><Telephone>33441</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>Keitai F-04D</Name><Telephone>59272</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Keks</Name><Telephone>5357</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Keks Club</Name><Telephone>9097</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>kekstee</Name><Telephone>23267</Telephone></DirectoryEntry>
@@ -2149,6 +2155,7 @@
   <DirectoryEntry><Name>Kush</Name><Telephone>34578</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>kveim's DECT</Name><Telephone>7079</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>kwint</Name><Telephone>72098</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>kwint</Name><Telephone>71054</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>kwolky (mischkonsum)</Name><Telephone>97128</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>kwull</Name><Telephone>2588</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>kwull gsm</Name><Telephone>5580</Telephone></DirectoryEntry>
@@ -2192,11 +2199,4 @@
   <DirectoryEntry><Name>Lambda (Aaaaaaaaaaaa)</Name><Telephone>5632</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>lambda (a1 wiesbaden)</Name><Telephone>94153</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Lambda8 (Aaaaaaaaaaaa)</Name><Telephone>9794</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>Lami</Name><Telephone>30470</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>Landa (Binary Kitchen)</Name><Telephone>43053</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>Landratte</Name><Telephone>51904</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>Langoor (c3stadtwerke)</Name><Telephone>5647</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>lara</Name><Telephone>6316</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>lare</Name><Telephone>3035</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>Laris</Name><Telephone>4129</Telephone></DirectoryEntry>
 </YealinkIPPhoneDirectory>

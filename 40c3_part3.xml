@@ -1,4 +1,11 @@
 <YealinkIPPhoneDirectory>
+  <DirectoryEntry><Name>Lami</Name><Telephone>30470</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>Landa (Binary Kitchen)</Name><Telephone>43053</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>Landratte</Name><Telephone>51904</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>Langoor (c3stadtwerke)</Name><Telephone>5647</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>lara</Name><Telephone>6316</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>lare</Name><Telephone>3035</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>Laris</Name><Telephone>4129</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>LAron</Name><Telephone>84435</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Lars (Himmel)</Name><Telephone>5270</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Lars (BornHack)</Name><Telephone>69485</Telephone></DirectoryEntry>
@@ -430,6 +437,7 @@
   <DirectoryEntry><Name>Luke</Name><Telephone>52069</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Luke (d)</Name><Telephone>60741</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Luke (e)</Name><Telephone>60742</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>Luke (B1)</Name><Telephone>86163</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>LukeFZ (ctf / flux)</Name><Telephone>3939</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>lukegb</Name><Telephone>54210</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Lukers</Name><Telephone>2407</Telephone></DirectoryEntry>
@@ -866,6 +874,7 @@
   <DirectoryEntry><Name>MaxX (ILMSpace)</Name><Telephone>50911</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>May (Tph)</Name><Telephone>65708</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>May-Lee (Milliways)</Name><Telephone>89868</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>Maybe Mia</Name><Telephone>64271</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Mayla</Name><Telephone>92142</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>MayNiklas (WASPS &amp; friends)</Name><Telephone>6459</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>MayNiklas (stationary) (WASPS &amp; friends)</Name><Telephone>6557</Telephone></DirectoryEntry>
@@ -892,6 +901,7 @@
   <DirectoryEntry><Name>McToel</Name><Telephone>7016</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>mde</Name><Telephone>6330</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>MDz</Name><Telephone>63942</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>Me</Name><Telephone>6715</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>me</Name><Telephone>83962</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Mechks</Name><Telephone>34574</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>medea</Name><Telephone>32422</Telephone></DirectoryEntry>
@@ -1228,6 +1238,7 @@
   <DirectoryEntry><Name>Mr_Captcha</Name><Telephone>8866</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Mr_T</Name><Telephone>82954</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>mraerino</Name><Telephone>6724</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>MrBronze (40c3)</Name><Telephone>70280</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>MrCraft</Name><Telephone>65916</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>MrDuck</Name><Telephone>9519</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Mreeeeeow</Name><Telephone>65166</Telephone></DirectoryEntry>
@@ -1639,6 +1650,7 @@
   <DirectoryEntry><Name>nukoolar</Name><Telephone>2832</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Nukumi</Name><Telephone>6214</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Null</Name><Telephone>6657</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>NULL</Name><Telephone>6148</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>nullable (23777)</Name><Telephone>79070</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>nullpointer left the group (Anarchist village)</Name><Telephone>90542</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>nullpointer mobile (Anarchist village)</Name><Telephone>98197</Telephone></DirectoryEntry>
@@ -1878,6 +1890,7 @@
   <DirectoryEntry><Name>Paul (Chaos Outpost)</Name><Telephone>6072</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Paul</Name><Telephone>51802</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Paul (Sendezentrum)</Name><Telephone>31460</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>Paul (Xhain)</Name><Telephone>33389</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Paul Braeuning</Name><Telephone>2136</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Paul Braeuning</Name><Telephone>2264</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Paul Loth (Krautspace)</Name><Telephone>6916</Telephone></DirectoryEntry>
@@ -2052,6 +2065,7 @@
   <DirectoryEntry><Name>pink_pirate</Name><Telephone>4272</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>pinkdispatcher</Name><Telephone>7389</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>pinkipink07 (KalkSpace Assembly)</Name><Telephone>7657</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>Pinnax</Name><Telephone>45187</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Pinopino (Ccc40)</Name><Telephone>45140</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>pintman (BETA) (Das Labor/flipflapflop)</Name><Telephone>2382</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>piPa (HDGDL)</Name><Telephone>7472</Telephone></DirectoryEntry>
@@ -2086,6 +2100,7 @@
   <DirectoryEntry><Name>Pl0myk (Iga) (Yes)</Name><Telephone>61052</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>PLAC</Name><Telephone>7522</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Placeblock (K4CG)</Name><Telephone>6306</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>Placeblock (K4CG)</Name><Telephone>51497</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>PLAN (GAME)</Name><Telephone>7526</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>PlanetEarth</Name><Telephone>8830</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>PlantPalFynn (KITCTF)</Name><Telephone>9895</Telephone></DirectoryEntry>
@@ -2184,19 +2199,4 @@
   <DirectoryEntry><Name>ProbierTier | Thilo</Name><Telephone>69480</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>ProfCompMod</Name><Telephone>53868</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>profiluefter (@Home)</Name><Telephone>25187</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>profmaad (Transalpin)</Name><Telephone>4423</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>profmaad (Transalpin)</Name><Telephone>2301</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>Profpatsch (OFPAT) (OpenLab Augsburg)</Name><Telephone>63728</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>prog|hrt (around)</Name><Telephone>7349</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>Projekt 31 (Komona - Komon*in (B3))</Name><Telephone>31099</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>Projektor 3000</Name><Telephone>13000</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>promasu</Name><Telephone>6389</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>prose</Name><Telephone>6672</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>Proto</Name><Telephone>89175</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>Protracker (Chaoswelle)</Name><Telephone>8242</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>provisioner (c-base Habitat, DIDay Assembly)</Name><Telephone>50729</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>ProZion24</Name><Telephone>9466</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>ProZion24 | 5G</Name><Telephone>67864</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>ProZion24 | DECT</Name><Telephone>3091</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>prozyon</Name><Telephone>2454</Telephone></DirectoryEntry>
 </YealinkIPPhoneDirectory>

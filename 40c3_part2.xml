@@ -1,4 +1,9 @@
 <YealinkIPPhoneDirectory>
+  <DirectoryEntry><Name>elzbeth (Kidspace)</Name><Telephone>3592</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>Emacs assembly (Emacs assembly)</Name><Telephone>50966</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>emb</Name><Telephone>79304</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>ember</Name><Telephone>5375</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>Ember (SoCo Assembly)</Name><Telephone>4086</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Ember (CCC)</Name><Telephone>66341</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>embers</Name><Telephone>4569</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>embr</Name><Telephone>3627</Telephone></DirectoryEntry>
@@ -149,6 +154,7 @@
   <DirectoryEntry><Name>Exciton (Kidspace)</Name><Telephone>2726</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>exe</Name><Telephone>3936</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>EXEC (GAME)</Name><Telephone>3932</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>Exo (Binary Kitchen)</Name><Telephone>84077</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>exonaiku (das Labor)</Name><Telephone>5731</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>exotwist</Name><Telephone>59191</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>experimental BTX dialup</Name><Telephone>8289</Telephone></DirectoryEntry>
@@ -1545,6 +1551,7 @@
   <DirectoryEntry><Name>jim</Name><Telephone>3903</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>jinxx</Name><Telephone>5699</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>jiribal</Name><Telephone>34947</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>jiribal_test_SIP</Name><Telephone>69868</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>jitter (cdc)</Name><Telephone>5622</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>jitter (roaming)</Name><Telephone>5624</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>jitter (roaming)</Name><Telephone>5620</Telephone></DirectoryEntry>
@@ -1626,6 +1633,7 @@
   <DirectoryEntry><Name>Jolly EWSD phone (PoC)</Name><Telephone>91000</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>jolo</Name><Telephone>6727</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>jolo 2</Name><Telephone>39519</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>jomo</Name><Telephone>5666</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>jomority</Name><Telephone>96594</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Jomosoto</Name><Telephone>7475</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>jona / epsilon (Hackwerk Aalen)</Name><Telephone>5662</Telephone></DirectoryEntry>
@@ -2038,6 +2046,7 @@
   <DirectoryEntry><Name>Kocik</Name><Telephone>24752</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Kodex (Netz39 e.V.)</Name><Telephone>5391</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Kodi</Name><Telephone>60089</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>Kodi</Name><Telephone>24789</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>koebi</Name><Telephone>81831</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Koeter (Maschinendeck)</Name><Telephone>61803</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>kohbrax (shoc)</Name><Telephone>55353</Telephone></DirectoryEntry>
@@ -2111,6 +2120,7 @@
   <DirectoryEntry><Name>KristianL</Name><Telephone>81408</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>kritis</Name><Telephone>5787</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Kritis Sip</Name><Telephone>5788</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>Kritnich (Maglab)</Name><Telephone>82614</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>kritzl</Name><Telephone>5545</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>kroncks (universe)</Name><Telephone>7913</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Krubilas</Name><Telephone>5782</Telephone></DirectoryEntry>
@@ -2189,14 +2199,4 @@
   <DirectoryEntry><Name>LadyRaven (CERT)</Name><Telephone>5326</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>laelle (40c3)</Name><Telephone>53783</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>LaForge (c3isdn)</Name><Telephone>8850</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>Lain</Name><Telephone>5246</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>Lain / zer0 / koex</Name><Telephone>89611</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>laird_dave (CERT || Bunte Anstalt Technisches Hackwerk)</Name><Telephone>3283</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>laird_dave extern</Name><Telephone>5247</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>lakimi</Name><Telephone>5254</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>Lalou (cccfr)</Name><Telephone>8741</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>lamaboy (-)</Name><Telephone>89155</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>Lambda (Aaaaaaaaaaaa)</Name><Telephone>5632</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>lambda (a1 wiesbaden)</Name><Telephone>94153</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>Lambda8 (Aaaaaaaaaaaa)</Name><Telephone>9794</Telephone></DirectoryEntry>
 </YealinkIPPhoneDirectory>

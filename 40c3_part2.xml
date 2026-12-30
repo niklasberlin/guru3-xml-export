@@ -1,4 +1,6 @@
 <YealinkIPPhoneDirectory>
+  <DirectoryEntry><Name>Eleos</Name><Telephone>43708</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>Elfe (CCH)</Name><Telephone>98272</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>elfrinjo</Name><Telephone>6606</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>elfy</Name><Telephone>9353</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Elgar</Name><Telephone>8339</Telephone></DirectoryEntry>
@@ -1341,8 +1343,8 @@
   <DirectoryEntry><Name>irifea (gaming)</Name><Telephone>3728</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>iris</Name><Telephone>81578</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Iris</Name><Telephone>74792</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>iris - valzzu</Name><Telephone>95062</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>iris - valzzu - eSIM</Name><Telephone>54646</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>iris - valzzu - laptop</Name><Telephone>95062</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>iris - valzzu - SIM (everywhere)</Name><Telephone>41354</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Iris Young</Name><Telephone>8032</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>iris.z64 (estrogen)</Name><Telephone>57436</Telephone></DirectoryEntry>
@@ -1607,7 +1609,6 @@
   <DirectoryEntry><Name>Jessica V</Name><Telephone>57456</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>JessyMee (Haecksen)</Name><Telephone>6046</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>jeysal</Name><Telephone>4298</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>jezuz</Name><Telephone>72017</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>JF (Hanburg)</Name><Telephone>98190</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>jFi</Name><Telephone>2170</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>jFi</Name><Telephone>5202</Telephone></DirectoryEntry>
@@ -1803,6 +1804,7 @@
   <DirectoryEntry><Name>Julian</Name><Telephone>81267</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Julian</Name><Telephone>56922</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Julian</Name><Telephone>92505</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>Julian (B2 Signalspielplatz)</Name><Telephone>31313</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Julian (Qup)</Name><Telephone>7524</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Julian (Qup)</Name><Telephone>7523</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Julian01</Name><Telephone>5056</Telephone></DirectoryEntry>
@@ -1933,6 +1935,7 @@
   <DirectoryEntry><Name>karotte</Name><Telephone>6983</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Karrn (Chaosfurs)</Name><Telephone>90545</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Karsten / Kari</Name><Telephone>5271</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>karsten11</Name><Telephone>33251</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Karui Hoshimiya (Chaostreff Dortmund @ Chaos West)</Name><Telephone>5278</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>kasane mica</Name><Telephone>8386</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>kasoban</Name><Telephone>5276</Telephone></DirectoryEntry>
@@ -2196,7 +2199,4 @@
   <DirectoryEntry><Name>Kristbaum</Name><Telephone>49227</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>KristianL</Name><Telephone>81408</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>kritis</Name><Telephone>5787</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>Kritis Sip</Name><Telephone>5788</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>Kritnich (Maglab)</Name><Telephone>82614</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>kritzl</Name><Telephone>5545</Telephone></DirectoryEntry>
 </YealinkIPPhoneDirectory>

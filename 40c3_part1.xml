@@ -204,7 +204,7 @@
   <DirectoryEntry><Name>ACABio</Name><Telephone>24698</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>accek</Name><Telephone>7934</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Accessibility Helpdesk (Accessibility Helpdesk (B1 OG))</Name><Telephone>1155</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>Acedia (She/Her) (LOC, Somewhere on the 40C3)</Name><Telephone>4020</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>Acedia (She/Her) (LOC | Somewhere on the 40C3)</Name><Telephone>4020</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>aceryz (Cebula Cluster)</Name><Telephone>71617</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Aceton05</Name><Telephone>82959</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>achilleas</Name><Telephone>47615</Telephone></DirectoryEntry>
@@ -1125,6 +1125,7 @@
   <DirectoryEntry><Name>bytefighter</Name><Telephone>6877</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>bytefighter mobile</Name><Telephone>6878</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>byteja (Haecksen Workshops)</Name><Telephone>7111</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>byterazor (Geraffel-Village)</Name><Telephone>45035</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>byzzyy (DIday assembly)</Name><Telephone>6474</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>byzzyy (40c3 c-base)</Name><Telephone>78973</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>C</Name><Telephone>7390</Telephone></DirectoryEntry>
@@ -1474,6 +1475,7 @@
   <DirectoryEntry><Name>clarity (Cloakroom / Lost&amp;Found)</Name><Telephone>2527</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>clarity mobile</Name><Telephone>59303</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Claude Plays Congress Plays Pokemon</Name><Telephone>59858</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>ClaudeCodeCongress</Name><Telephone>58764</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Claudi</Name><Telephone>61227</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Claudia_DO2CI</Name><Telephone>5304</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Clauric</Name><Telephone>8485</Telephone></DirectoryEntry>
@@ -1520,6 +1522,7 @@
   <DirectoryEntry><Name>CodeFummel (Chaospott)</Name><Telephone>42192</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>coderobe (freeside)</Name><Telephone>6333</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>CodingLion</Name><Telephone>21971</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>CodingLion  (gsm)</Name><Telephone>65180</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>CodingMarco DECT (Selfnet)</Name><Telephone>3458</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>CodingMarco GSM (Selfnet e.V.)</Name><Telephone>87580</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>cola</Name><Telephone>2652</Telephone></DirectoryEntry>
@@ -2196,7 +2199,4 @@
   <DirectoryEntry><Name>Eleon (c3lf / cloakroom)</Name><Telephone>4232</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Eleos</Name><Telephone>43708</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Elfe (CCH)</Name><Telephone>98272</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>elfrinjo</Name><Telephone>6606</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>elfy</Name><Telephone>9353</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>Elgar</Name><Telephone>8339</Telephone></DirectoryEntry>
 </YealinkIPPhoneDirectory>

@@ -1,4 +1,10 @@
 <YealinkIPPhoneDirectory>
+  <DirectoryEntry><Name>Pinnax</Name><Telephone>45187</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>Pinopino (Ccc40)</Name><Telephone>45140</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>pinpox (birkenhead)</Name><Telephone>61475</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>pintman (BETA) (Das Labor/flipflapflop)</Name><Telephone>2382</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>piPa (HDGDL)</Name><Telephone>7472</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>pipe</Name><Telephone>7473</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>piripoddo</Name><Telephone>9610</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>piripoddo</Name><Telephone>9609</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Piripoddu not real (No clue)</Name><Telephone>9611</Telephone></DirectoryEntry>
@@ -212,7 +218,7 @@
   <DirectoryEntry><Name>Qrooky</Name><Telephone>21954</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Qrooky</Name><Telephone>70777</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>qsx (c3gsm)</Name><Telephone>8086</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>Quad</Name><Telephone>3287</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>Quad (Chaosfurs / ChaosPonies)</Name><Telephone>3287</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>quagga</Name><Telephone>6731</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Quaji</Name><Telephone>26187</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Qualcomm 9008</Name><Telephone>9008</Telephone></DirectoryEntry>
@@ -469,7 +475,6 @@
   <DirectoryEntry><Name>rocketmanTom</Name><Telephone>8226</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>rode (Chaos Mentors)</Name><Telephone>5183</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Rodirik</Name><Telephone>6290</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>roehlc</Name><Telephone>3145</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>rofro family</Name><Telephone>5501</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>rofro family</Name><Telephone>5503</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>rofro family</Name><Telephone>5502</Telephone></DirectoryEntry>
@@ -672,6 +677,7 @@
   <DirectoryEntry><Name>Sasha</Name><Telephone>94470</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Saski (mobil)</Name><Telephone>81707</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Saskia137</Name><Telephone>7737</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>saskiii</Name><Telephone>25823</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Sato (CCCFR)</Name><Telephone>78967</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>saucisse</Name><Telephone>79079</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>saumon</Name><Telephone>32842</Telephone></DirectoryEntry>
@@ -915,6 +921,7 @@
   <DirectoryEntry><Name>Silvester</Name><Telephone>3112</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Sim (Rainbow Boulevard)</Name><Telephone>9007</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>sim</Name><Telephone>40488</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>sim</Name><Telephone>93626</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>simcup (freies labor)</Name><Telephone>79073</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Simi</Name><Telephone>6429</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>simi</Name><Telephone>57685</Telephone></DirectoryEntry>
@@ -926,8 +933,9 @@
   <DirectoryEntry><Name>Simon (Digitalcourage)</Name><Telephone>75110</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Simon</Name><Telephone>93853</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Simon (40C3)</Name><Telephone>34913</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>Simon</Name><Telephone>25935</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Simon (cato447) (h4tum)</Name><Telephone>71447</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>Simon HB3XDB (Remote)</Name><Telephone>79656</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>Simon HB3XDB</Name><Telephone>25935</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Simon Ox (Hamburg)</Name><Telephone>2604</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Simon S. (FabulousLab Munich)</Name><Telephone>8442</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Simon.</Name><Telephone>62593</Telephone></DirectoryEntry>
@@ -1328,7 +1336,7 @@
   <DirectoryEntry><Name>Sven</Name><Telephone>90139</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Sven / HeNeArXn</Name><Telephone>7450</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Sven Thomsen (40C3)</Name><Telephone>81955</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>Sven Thomsen</Name><Telephone>33854</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>Sven Thomsen (Toppoint)</Name><Telephone>33854</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>SvenJ</Name><Telephone>6852</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>svenja</Name><Telephone>7854</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Svenja</Name><Telephone>6113</Telephone></DirectoryEntry>
@@ -1777,7 +1785,7 @@
   <DirectoryEntry><Name>Tony</Name><Telephone>2504</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Toph</Name><Telephone>9594</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Toppoint Hackspace (Toppoint Kiel)</Name><Telephone>30946</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>Toppoint Stand</Name><Telephone>5410</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>Toppoint Stand (Toppoint)</Name><Telephone>5410</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>topy</Name><Telephone>33256</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Torben (40c3)</Name><Telephone>5479</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Torben (C3FL @ MOiN)</Name><Telephone>34989</Telephone></DirectoryEntry>
@@ -1836,6 +1844,7 @@
   <DirectoryEntry><Name>treby</Name><Telephone>71958</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>treby</Name><Telephone>72080</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>treefeli</Name><Telephone>3395</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>Treibstoff</Name><Telephone>59532</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>TREN - 40C3 Anreisespiel</Name><Telephone>8736</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>trenu</Name><Telephone>74307</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>treysis</Name><Telephone>2543</Telephone></DirectoryEntry>
@@ -2190,13 +2199,4 @@
   <DirectoryEntry><Name>Wdlbrmft</Name><Telephone>92526</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>WE HAVE A 2319</Name><Telephone>2319</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>webbie (komona)</Name><Telephone>6664</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>WebFreak (Hopfenspace)</Name><Telephone>93884</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>weebzzz (everywhere)</Name><Telephone>27106</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>Weed Hitter</Name><Telephone>2459</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>Weed, Hash &amp; Psychedelics</Name><Telephone>4288</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>Weed, Hash &amp; Psychedelics</Name><Telephone>8825</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>Weed, Hash &amp; Psychedelics</Name><Telephone>4769</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>Weed, Hash &amp; Psychedelics</Name><Telephone>5789</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>weewoo (Transalpin and roaming)</Name><Telephone>9396</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>wellenformer</Name><Telephone>7117</Telephone></DirectoryEntry>
 </YealinkIPPhoneDirectory>

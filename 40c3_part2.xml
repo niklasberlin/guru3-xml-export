@@ -1,4 +1,7 @@
 <YealinkIPPhoneDirectory>
+  <DirectoryEntry><Name>elfrinjo</Name><Telephone>6606</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>elfy</Name><Telephone>9353</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>Elgar</Name><Telephone>8339</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Eli</Name><Telephone>26390</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>eli (Das Labor)</Name><Telephone>21835</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Eliah (mal hier mal da)</Name><Telephone>8282</Telephone></DirectoryEntry>
@@ -19,7 +22,7 @@
   <DirectoryEntry><Name>ellcs</Name><Telephone>8163</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>elle</Name><Telephone>6229</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>ellebam (CCH)</Name><Telephone>41076</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>Elli</Name><Telephone>6493</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>Elli (Jugend Hackt)</Name><Telephone>6493</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Elli</Name><Telephone>6041</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Elli GSM</Name><Telephone>93041</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>elli1337 (everywhere)</Name><Telephone>59136</Telephone></DirectoryEntry>
@@ -79,7 +82,7 @@
   <DirectoryEntry><Name>emo-mruczek (Cebula Cluster)</Name><Telephone>61800</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Emp</Name><Telephone>3915</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>emparamol</Name><Telephone>8583</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>emperor (Membershipdesk)</Name><Telephone>3670</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>emperor</Name><Telephone>3671</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>empyyy (HAM)</Name><Telephone>36615</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>emu</Name><Telephone>3681</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>emy</Name><Telephone>4276</Telephone></DirectoryEntry>
@@ -343,6 +346,7 @@
   <DirectoryEntry><Name>Ferox</Name><Telephone>5852</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>ferrez (kidspace)</Name><Telephone>7240</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>ferrum</Name><Telephone>3144</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>ferrum</Name><Telephone>31450</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Feu (Nerdberg)</Name><Telephone>6690</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Feuerblitz007</Name><Telephone>2431</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Feuerlein</Name><Telephone>93183</Telephone></DirectoryEntry>
@@ -1227,7 +1231,6 @@
   <DirectoryEntry><Name>i4n (Cell)</Name><Telephone>4461</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>I5olde (The closest bar)</Name><Telephone>50979</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>I9e1</Name><Telephone>7024</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>Iaco_Sim</Name><Telephone>92138</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Iam4xel (Axel)</Name><Telephone>76799</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>iameik</Name><Telephone>95739</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Ian (Netz AK e.V)</Name><Telephone>75111</Telephone></DirectoryEntry>
@@ -1235,7 +1238,6 @@
   <DirectoryEntry><Name>ian5v (berlin)</Name><Telephone>6704</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Ianni</Name><Telephone>55971</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Ianni_esim</Name><Telephone>64732</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>Iaso (40C3)</Name><Telephone>70394</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>ibot3</Name><Telephone>2683</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>ic</Name><Telephone>64800</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>iCantaffordaname (C40c3)</Name><Telephone>34857</Telephone></DirectoryEntry>
@@ -1339,8 +1341,8 @@
   <DirectoryEntry><Name>irifea (gaming)</Name><Telephone>3728</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>iris</Name><Telephone>81578</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Iris</Name><Telephone>74792</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>iris - laptop</Name><Telephone>95062</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>iris - valzzu - eSIM</Name><Telephone>54646</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>iris - valzzu - laptop</Name><Telephone>95062</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>iris - valzzu - SIM (everywhere)</Name><Telephone>41354</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Iris Young</Name><Telephone>8032</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>iris.z64 (estrogen)</Name><Telephone>57436</Telephone></DirectoryEntry>
@@ -1430,6 +1432,7 @@
   <DirectoryEntry><Name>jabot</Name><Telephone>33443</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Jack</Name><Telephone>5225</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>jack</Name><Telephone>98498</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>jackbot</Name><Telephone>89147</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Jacob (Jacob's pocket (hopefully))</Name><Telephone>43497</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Jacopo</Name><Telephone>9078</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Jacopo</Name><Telephone>34120</Telephone></DirectoryEntry>
@@ -1858,7 +1861,7 @@
   <DirectoryEntry><Name>k4m1 (40c3)</Name><Telephone>9600</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>k7nx (Vie)</Name><Telephone>79046</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Kaba (40C3)</Name><Telephone>71055</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>Kachelumgebung (formerly Obama's Convenient Ramp Emporium) (NyxDA)</Name><Telephone>5245</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>Kachelumgebung (NyxDA)</Name><Telephone>5245</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Kaczka (Cebula Cluster)</Name><Telephone>63955</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>kademlia SIP (cope.works assembly)</Name><Telephone>4622</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>kadse (c4)</Name><Telephone>5237</Telephone></DirectoryEntry>
@@ -2196,7 +2199,4 @@
   <DirectoryEntry><Name>Kritis Sip</Name><Telephone>5788</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Kritnich (Maglab)</Name><Telephone>82614</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>kritzl</Name><Telephone>5545</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>kroncks (universe)</Name><Telephone>7913</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>Krubilas</Name><Telephone>5782</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>Krussy</Name><Telephone>83123</Telephone></DirectoryEntry>
 </YealinkIPPhoneDirectory>

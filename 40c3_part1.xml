@@ -93,7 +93,6 @@
   <DirectoryEntry><Name>40C3</Name><Telephone>61436</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>40c3</Name><Telephone>62386</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>40c3</Name><Telephone>76811</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>40C3</Name><Telephone>79452</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>40C3 Phone</Name><Telephone>45819</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>413</Name><Telephone>43900</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>42 Berlin &amp; fablab|nk (Hardware Hacking Area - Hall B2)</Name><Telephone>42816</Telephone></DirectoryEntry>
@@ -186,7 +185,7 @@
   <DirectoryEntry><Name>Aaron</Name><Telephone>8982</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Aaron</Name><Telephone>2276</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Aaron</Name><Telephone>70551</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>aaron (C3D2)</Name><Telephone>72440</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>aaron (C3D2)</Name><Telephone>76432</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Aaron</Name><Telephone>51099</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Aaron</Name><Telephone>60952</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>abacab (Chaotikum)</Name><Telephone>24721</Telephone></DirectoryEntry>
@@ -417,8 +416,9 @@
   <DirectoryEntry><Name>Andi DECT (Helferlein)</Name><Telephone>5515</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Andi SIP</Name><Telephone>5525</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Andi121</Name><Telephone>68612</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>Andi121</Name><Telephone>68610</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>Andi121</Name><Telephone>71920</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>Andi121  (DECT)</Name><Telephone>30561</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>Andi121  (GSM)</Name><Telephone>30562</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>Andi121  (SIP)</Name><Telephone>30563</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Andi_</Name><Telephone>55960</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>andiandi</Name><Telephone>4689</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>andibraeu</Name><Telephone>2728</Telephone></DirectoryEntry>
@@ -905,7 +905,7 @@
   <DirectoryEntry><Name>Binary</Name><Telephone>24729</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>binbash</Name><Telephone>8911</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>bini</Name><Telephone>9436</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>binmodem test (HSNL)</Name><Telephone>81736</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>binmodem test</Name><Telephone>81736</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>binsky (mag.lab)</Name><Telephone>39008</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Biocrafting</Name><Telephone>6850</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>biohazard (Somewhere)</Name><Telephone>4201</Telephone></DirectoryEntry>
@@ -1251,6 +1251,7 @@
   <DirectoryEntry><Name>Cassi</Name><Telephone>32950</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Cat</Name><Telephone>2284</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>cat4laugh</Name><Telephone>60025</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>catcalling</Name><Telephone>32655</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>catch (hiding)</Name><Telephone>2999</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Catha (40c3)</Name><Telephone>29181</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>cathray</Name><Telephone>59433</Telephone></DirectoryEntry>
@@ -1913,8 +1914,10 @@
   <DirectoryEntry><Name>Diabo</Name><Telephone>2808</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Diac</Name><Telephone>8520</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Diac (Ropelabs)</Name><Telephone>66254</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>dial2jam (in your telephone)</Name><Telephone>7346</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>dial2jam (support: 2439) (in your telephone)</Name><Telephone>7346</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>diana (KrautSpace)</Name><Telephone>6911</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>diaspora (any) (diaspora* assembly)</Name><Telephone>78953</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>diaspora (any) (diaspora* assembly)</Name><Telephone>51983</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>dichlihacks-sip (zhbase)</Name><Telephone>70553</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Dichtcrew FOH A1 (FOH A1)</Name><Telephone>8512</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Dichter</Name><Telephone>5500</Telephone></DirectoryEntry>
@@ -2196,7 +2199,4 @@
   <DirectoryEntry><Name>elfrinjo</Name><Telephone>6606</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>elfy</Name><Telephone>9353</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Elgar</Name><Telephone>8339</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>Eli</Name><Telephone>26390</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>eli (Das Labor)</Name><Telephone>21835</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>Eliah (mal hier mal da)</Name><Telephone>8282</Telephone></DirectoryEntry>
 </YealinkIPPhoneDirectory>

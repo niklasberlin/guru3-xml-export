@@ -1,4 +1,7 @@
 <YealinkIPPhoneDirectory>
+  <DirectoryEntry><Name>Krussy</Name><Telephone>84123</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>Krussy</Name><Telephone>87123</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>Krystian</Name><Telephone>37080</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>ksaweryr (Pothloe CFT)</Name><Telephone>31463</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>kshade</Name><Telephone>7026</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>KSM1??</Name><Telephone>5761</Telephone></DirectoryEntry>
@@ -488,6 +491,7 @@
   <DirectoryEntry><Name>LucyLuuu</Name><Telephone>4701</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>LucyLuuu (SIP)</Name><Telephone>4702</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Ludo</Name><Telephone>4992</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>Ludwig (Void)</Name><Telephone>51960</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>LUDY / LBehm / Krautspace Jena</Name><Telephone>5839</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>lufti_caller (schaffenburg)</Name><Telephone>35061</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>lufti_dect (Schaffenburg)</Name><Telephone>3519</Telephone></DirectoryEntry>
@@ -931,6 +935,7 @@
   <DirectoryEntry><Name>maurerle (B&amp;B)</Name><Telephone>50599</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>maurizi0 (space)</Name><Telephone>48422</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Maus</Name><Telephone>6287</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>Maus</Name><Telephone>62387</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Mavy (B2)</Name><Telephone>39474</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Max</Name><Telephone>4510</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Max</Name><Telephone>6292</Telephone></DirectoryEntry>
@@ -1707,6 +1712,7 @@
   <DirectoryEntry><Name>nols (Datenburg/Bonn)</Name><Telephone>8891</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>nomi</Name><Telephone>9010</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>nomike</Name><Telephone>3266</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>nomike - GSM (B2)</Name><Telephone>32656</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>nomino</Name><Telephone>7570</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>nomis</Name><Telephone>9661</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>nomux / Lennart</Name><Telephone>6689</Telephone></DirectoryEntry>
@@ -1838,10 +1844,12 @@
   <DirectoryEntry><Name>olasd</Name><Telephone>7063</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>OleD (muCCC / CERT)</Name><Telephone>6533</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>oleggtro gsm</Name><Telephone>75118</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>oleggtro sip</Name><Telephone>75119</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>olewales dect (Lodz Hackerspace)</Name><Telephone>62485</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>olewales esim (Lodz Hackerspace)</Name><Telephone>29235</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>olewales sim (40c3)</Name><Telephone>25174</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>oli (Hacksaar)</Name><Telephone>5335</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>Oli</Name><Telephone>79452</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>oli omega (Transalpin / CCC Bern)</Name><Telephone>64533</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Oliver</Name><Telephone>8486</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>oliver-dect</Name><Telephone>85631</Telephone></DirectoryEntry>
@@ -1938,7 +1946,6 @@
   <DirectoryEntry><Name>Paddy</Name><Telephone>60560</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Paddy</Name><Telephone>87233</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>paika</Name><Telephone>5786</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>paintedingo</Name><Telephone>93021</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Pakcheu</Name><Telephone>74330</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>palaract</Name><Telephone>4559</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Palle (Rust Assembly)</Name><Telephone>8887</Telephone></DirectoryEntry>
@@ -2147,6 +2154,7 @@
   <DirectoryEntry><Name>Phononic</Name><Telephone>2774</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>phorcys / adL &gt;_&lt;</Name><Telephone>2788</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Phos</Name><Telephone>97518</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>photm (Klimathematik Augsburg)</Name><Telephone>36431</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Photon303 (Mobile)</Name><Telephone>59302</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Photonenwerfer (MOiN)</Name><Telephone>3534</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Photubias</Name><Telephone>33254</Telephone></DirectoryEntry>
@@ -2187,16 +2195,8 @@
   <DirectoryEntry><Name>pinkipink07 (KalkSpace Assembly)</Name><Telephone>7657</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Pinnax</Name><Telephone>45187</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>Pinopino (Ccc40)</Name><Telephone>45140</Telephone></DirectoryEntry>
+  <DirectoryEntry><Name>pinpox (birkenhead)</Name><Telephone>61475</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>pintman (BETA) (Das Labor/flipflapflop)</Name><Telephone>2382</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>piPa (HDGDL)</Name><Telephone>7472</Telephone></DirectoryEntry>
   <DirectoryEntry><Name>pipe</Name><Telephone>7473</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>piripoddo</Name><Telephone>9610</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>piripoddo</Name><Telephone>9609</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>Piripoddu not real (No clue)</Name><Telephone>9611</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>pistonminer</Name><Telephone>9559</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>pitastrudl</Name><Telephone>2864</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>pitastrudl</Name><Telephone>7482</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>Pitbull's Hit Song "Hotel Room Service"</Name><Telephone>7015</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>Pitt (TBA)</Name><Telephone>7488</Telephone></DirectoryEntry>
-  <DirectoryEntry><Name>Pixel (c3twink)</Name><Telephone>6425</Telephone></DirectoryEntry>
 </YealinkIPPhoneDirectory>
